@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T15:50:00+09:00",
+  "updated_at": "2026-11-29T08:07:54+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -474,6 +474,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "오후두시랩 주식회사",
+      "date": "2026-08",
+      "year": "2026",
+      "text": "광주 광산구·남부대학교와 시민참여형 생활탄소·ESG 플랫폼 구축 실증사업 착수(8월 27일 보도, 실증 완료 아님)",
+      "display_text": "(’26.8월) 광주 광산구·남부대학교와 시민참여형 생활탄소·ESG 플랫폼 구축 실증사업 착수(8월 27일 보도, 실증 완료 아님)",
+      "tag": "기술개발",
+      "url": "https://www.kspost.biz/ko-kr/articles/2866",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 이유씨엔씨",
@@ -1145,6 +1156,17 @@
       "evidence": true,
       "source_kind": "auto_verified",
       "display_text": "(’26.03월) 산업통상자원부 '나노융합산업 현장수요기반 실증 지원사업' 선정(기업 공식 연혁 2026년 3월 공시; 실증 완료가 아닌 지원사업 선정)"
+    },
+    {
+      "company": "(주)에이브람스",
+      "date": "2026-02-20",
+      "year": "2026",
+      "text": "충남대학교 환경공학과와 인력 양성 및 기술개발 산학프로젝트 업무협약 체결(2월 20일 공식 게시)",
+      "display_text": "(’26.2월) 충남대학교 환경공학과와 인력 양성 및 기술개발 산학프로젝트 업무협약 체결(2월 20일 공식 게시)",
+      "tag": "MOU",
+      "url": "https://www.abrs.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 스타스테크",
