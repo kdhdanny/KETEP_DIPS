@@ -2,20 +2,20 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-11-30T08:06:39+09:00",
+  "last_checked_at": "2026-12-01T08:50:26+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 기업 41개 및 기존 성과 476건 조회",
-    "41개 기업명 7개 그룹 검색 시도",
-    "헤럴드경제 및 플렉셀스페이스 공식 LinkedIn",
-    "The VC 플렉셀스페이스·퍼스트랩, 뉴스톱, 벤처로그"
+    "GitHub 기업 41개 및 기존 성과 485건 조회",
+    "41개 기업명 8개 그룹 최근 14일 검색 시도",
+    "벤처스퀘어 2026-11-30 워터베이션 기사 및 CUE 공식 사이트",
+    "The VC 일부 기업, 에코리뉴·바이오룸 공식 자료, 벤처로그"
   ],
   "added_event_count": 1,
-  "total_event_count": 485,
-  "last_update_at": "2026-11-30T10:21:00+09:00",
+  "total_event_count": 486,
+  "last_update_at": "2026-12-01T08:50:26+09:00",
   "status": "partial",
-  "notes": "ALATYR MOU 1건 추가. 퍼스트랩 투자 납입 완료 미확인으로 보류. 기업별 전수 검색 미완료.",
+  "notes": "워터베이션 국내·글로벌 공식몰 개시 1건 등록. 와디즈 펀딩 발생일 미확인 및 퍼스트랩 투자 납입 미확인 보류. 기업별 전수 검색 미완료.",
   "last_manual_update_at": "2026-11-30T10:21:00+09:00",
   "last_manual_added_event_count": 8,
   "pending_source_urls": [
