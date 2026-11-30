@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:06:39+09:00",
+  "updated_at": "2026-11-30T10:21:00+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -2071,6 +2071,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2025-08-26",
+      "year": "2025",
+      "text": "기업부설연구소 제107차 IR52 장영실 기술혁신상 수상",
+      "display_text": "(’25.8월) 기업부설연구소 제107차 IR52 장영실 기술혁신상 수상",
+      "tag": "수상",
+      "url": "https://eucnc.co.kr/kr/reference/news_dtl.php?idx=40&keyword=&keyword_type=&pageScale=10",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 에모닉",
       "date": "2025-08-14",
       "year": "2025",
@@ -2850,6 +2861,17 @@
       "url": "https://pmenergysolution.co.kr/ec-97-b0-ed-98-81/",
       "evidence": true,
       "source_kind": "source_excel"
+    },
+    {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2025-01",
+      "year": "2025",
+      "text": "S-OIL 온산석유화학단지 도료 납품(2024년 납품 개시 이후)",
+      "display_text": "(’25.1월) S-OIL 온산석유화학단지 도료 납품(2024년 납품 개시 이후)",
+      "tag": "판로개척",
+      "url": "https://www.eucnc.co.kr/kr/company/history.php",
+      "evidence": true,
+      "source_kind": "approved"
     },
     {
       "company": "주식회사 퍼스트랩",
@@ -4436,6 +4458,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2023-06",
+      "year": "2023",
+      "text": "미국 현지 요청에 따른 첫 제품 발송(유상 판매 및 수출계약 여부 미공개)",
+      "display_text": "(’23.6월) 미국 현지 요청에 따른 첫 제품 발송(유상 판매 및 수출계약 여부 미공개)",
+      "tag": "판로개척",
+      "url": "https://www.donga.com/news/It/article/all/20230710/120164187/1",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 아미스트",
       "date": "2023-05",
       "year": "2023",
@@ -4788,6 +4821,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "주식회사 블루랩스",
+      "date": "2023",
+      "year": "2023",
+      "text": "오이스터솝 현대백화점면세점 동대문점 및 온라인몰 입점(2023년 지원사업 연계, 정확한 입점일 미공개)",
+      "display_text": "(’23년) 오이스터솝 현대백화점면세점 동대문점 및 온라인몰 입점(2023년 지원사업 연계, 정확한 입점일 미공개)",
+      "tag": "판로개척",
+      "url": "https://www.mk.co.kr/news/business/10901786",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 파일러니어",
       "date": "2022-12",
       "year": "2022",
@@ -4953,6 +4997,28 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2022",
+      "year": "2022",
+      "text": "단·차열 도료 미국 CRRC 인증 획득(2022.06.13 보도 이전, 인증번호 미확인)",
+      "display_text": "(’22년) 단·차열 도료 미국 CRRC 인증 획득(2022.06.13 보도 이전, 인증번호 미확인)",
+      "tag": "인증",
+      "url": "https://www.donga.com/news/It/article/all/20230710/120164187/1",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
+      "company": "주식회사포어시스",
+      "date": "2022",
+      "year": "2022",
+      "text": "원종화 대표 해양수산과학기술대상 산업진흥 부문 우수상(해양수산부 장관상) 수상(2022.11.09 보도, 정확한 수상일 미확인)",
+      "display_text": "(’22년) 원종화 대표 해양수산과학기술대상 산업진흥 부문 우수상(해양수산부 장관상) 수상(2022.11.09 보도, 정확한 수상일 미확인)",
+      "tag": "수상",
+      "url": "https://www.etnews.com/20221109000333",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "로드원",
       "date": "2021-11",
       "year": "2021",
@@ -5092,6 +5158,17 @@
       "display_text": "(’21년) 산업통상자원부 휴미컨 신제품(NEP) 인증 획득",
       "tag": "인증",
       "url": "https://www.hu-master.com/company-history/",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
+      "company": "주식회사포어시스",
+      "date": "2021",
+      "year": "2021",
+      "text": "해양쓰레기 차단시설 조달청 혁신시제품 지정",
+      "display_text": "(’21년) 해양쓰레기 차단시설 조달청 혁신시제품 지정",
+      "tag": "판로개척",
+      "url": "https://www.etnews.com/20221109000333",
       "evidence": true,
       "source_kind": "approved"
     },
@@ -5248,6 +5325,17 @@
       "url": "https://www.elphoton.com/sub/profile.php",
       "evidence": true,
       "source_kind": "source_excel"
+    },
+    {
+      "company": "주식회사 블루랩스",
+      "date": "",
+      "year": "",
+      "text": "굴 껍데기 활용 뷰티케어 브랜드 리네 및 오이스터솝 출시(2023.12.19 보도 이전, 출시일 미상)",
+      "display_text": "(발생일 미상) 굴 껍데기 활용 뷰티케어 브랜드 리네 및 오이스터솝 출시(2023.12.19 보도 이전, 출시일 미상)",
+      "tag": "판로개척",
+      "url": "https://www.mk.co.kr/news/business/10901786",
+      "evidence": true,
+      "source_kind": "approved"
     }
   ]
 }
