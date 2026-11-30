@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T10:21:00+09:00",
+  "updated_at": "2026-12-01T08:50:26+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -54,6 +54,17 @@
       "display_text": "(’26.11월) 프랑스 궤도 데이터센터 개발기업 ALATYR와 우주 컴퓨팅 인프라용 태양광 전력 솔루션 협력 MOU 체결(독일 브레멘 Space Tech Expo Europe, 11월 19일 보도)",
       "tag": "MOU",
       "url": "https://biz.heraldcorp.com/article/10942457",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 워터베이션",
+      "date": "2026-11",
+      "year": "2026",
+      "text": "공기세척기 큐(CUE) 에어워셔 국내·글로벌 공식 온라인몰 운영 개시(글로벌몰 16개 언어·62개 지역 지원, 11월 30일 발표)",
+      "display_text": "(’26.11월) 공기세척기 큐(CUE) 에어워셔 국내·글로벌 공식 온라인몰 운영 개시(글로벌몰 16개 언어·62개 지역 지원, 11월 30일 발표)",
+      "tag": "판로개척",
+      "url": "https://www.venturesquare.net/1132479/",
       "evidence": true,
       "source_kind": "auto_verified"
     },
