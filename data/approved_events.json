@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T08:50:26+09:00",
+  "updated_at": "2026-12-01T14:59:00+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -4865,6 +4865,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "(주)피엠아이바이오텍",
+      "date": "2022-11",
+      "year": "2022",
+      "text": "한국과학기술지주(KST) 후속 투자 유치(2022년 후속 투자 확인, 정부 자료상 11월 추가 투자 전체 20억 원; KST 개별 투자액 및 정확한 투자일 미공개)",
+      "display_text": "(’22.11월) 한국과학기술지주(KST) 후속 투자 유치(2022년 후속 투자 확인, 정부 자료상 11월 추가 투자 전체 20억 원; KST 개별 투자액 및 정확한 투자일 미공개)",
+      "tag": "투자",
+      "url": "https://v.daum.net/v/20251130150249538",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "(주)뉴라이즌",
       "date": "2022-10",
       "year": "2022",
@@ -5094,6 +5105,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "(주)피엠아이바이오텍",
+      "date": "2021-09",
+      "year": "2021",
+      "text": "한국과학기술지주(KST) 초기 투자 유치(2021년 첫 투자 확인, 정부 자료상 9월 Series A 전체 17억 원; KST 개별 투자액 및 정확한 투자일 미공개)",
+      "display_text": "(’21.9월) 한국과학기술지주(KST) 초기 투자 유치(2021년 첫 투자 확인, 정부 자료상 9월 Series A 전체 17억 원; KST 개별 투자액 및 정확한 투자일 미공개)",
+      "tag": "투자",
+      "url": "https://v.daum.net/v/20251130150249538",
+      "evidence": true,
+      "source_kind": "approved"
     },
     {
       "company": "(주)뉴라이즌",
