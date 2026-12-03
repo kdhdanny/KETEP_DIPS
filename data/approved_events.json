@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T14:59:00+09:00",
+  "updated_at": "2026-12-03T09:13:00+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -289,6 +289,17 @@
       "source_kind": "approved_vol02_backfill"
     },
     {
+      "company": "핵사에너지 주식회사",
+      "date": "2026-10",
+      "year": "2026",
+      "text": "인포뱅크(iAccel) 2억 원 투자 유치(기업 공식 연혁 기준)",
+      "display_text": "(’26.10월) 인포뱅크(iAccel) 2억 원 투자 유치(기업 공식 연혁 기준)",
+      "tag": "투자",
+      "url": "https://www.bcnhexa.com/About-Us",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 이유씨엔씨",
       "date": "2026-09-30",
       "tag": "인증",
@@ -408,6 +419,17 @@
       "url": "https://www.donga.com/news/It/article/all/20260902/134594141/1",
       "evidence": true,
       "source_kind": "source_excel"
+    },
+    {
+      "company": "핵사에너지 주식회사",
+      "date": "2026-09",
+      "year": "2026",
+      "text": "Transol·Flexol 태양광 제품 출시",
+      "display_text": "(’26.9월) Transol·Flexol 태양광 제품 출시",
+      "tag": "판로개척",
+      "url": "https://www.bcnhexa.com/About-Us",
+      "evidence": true,
+      "source_kind": "approved"
     },
     {
       "company": "주식회사 퍼스트랩",
@@ -1851,6 +1873,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "핵사에너지 주식회사",
+      "date": "2025-11",
+      "year": "2025",
+      "text": "필름형 대면적 태양전지 모듈 최초 구현(기업 자체 개발 연혁 기준)",
+      "display_text": "(’25.11월) 필름형 대면적 태양전지 모듈 최초 구현(기업 자체 개발 연혁 기준)",
+      "tag": "기술개발",
+      "url": "https://www.bcnhexa.com/About-Us",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "알머티리얼즈 주식회사",
       "date": "2025-10-21",
       "year": "2025",
@@ -1968,6 +2001,17 @@
       "display_text": "(’25.10월) 독일 Dcubed와 차세대 태양광 어레이 개발 MOU 체결",
       "tag": "MOU",
       "url": "https://www.mt.co.kr/industry/2025/10/14/2025101415511960577",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
+      "company": "주식회사 피엠에너지솔루션",
+      "date": "2025-09-23",
+      "year": "2025",
+      "text": "인공지능 모델 기반 재사용 배터리의 스크리닝에 따른 그룹화 처리 방법, 장치 및 시스템 특허 등록(KR102862857B1)",
+      "display_text": "(’25.9월 23일) 인공지능 모델 기반 재사용 배터리의 스크리닝에 따른 그룹화 처리 방법, 장치 및 시스템 특허 등록(KR102862857B1)",
+      "tag": "기술개발",
+      "url": "https://patents.google.com/patent/KR102862857B1/ko",
       "evidence": true,
       "source_kind": "approved"
     },
@@ -3446,6 +3490,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "(주)에너리치",
+      "date": "2024-10",
+      "year": "2024",
+      "text": "Seed 투자 유치(투자기관 및 금액 비공개)",
+      "display_text": "(’24.10월) Seed 투자 유치(투자기관 및 금액 비공개)",
+      "tag": "투자",
+      "url": "https://thevc.kr/enerich/fundings",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 이유씨엔씨",
       "date": "2024-09-24",
       "year": "2024",
@@ -4855,6 +4910,17 @@
     },
     {
       "company": "주식회사 인피니티환경",
+      "date": "2022-11-24",
+      "year": "2022",
+      "text": "경남 스타트업 IR 온사이트 경진대회 우수상(경남지방중소벤처기업청장상) 수상, 11월 24일 시상",
+      "display_text": "(’22.11월 24일) 경남 스타트업 IR 온사이트 경진대회 우수상(경남지방중소벤처기업청장상) 수상, 11월 24일 시상",
+      "tag": "수상",
+      "url": "https://www.fnnews.com/news/202211251250170151",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
+      "company": "주식회사 인피니티환경",
       "date": "2022-11",
       "year": "2022",
       "text": "ISO 9001, 14001 인증",
@@ -5367,6 +5433,17 @@
       "display_text": "(발생일 미상) 굴 껍데기 활용 뷰티케어 브랜드 리네 및 오이스터솝 출시(2023.12.19 보도 이전, 출시일 미상)",
       "tag": "판로개척",
       "url": "https://www.mk.co.kr/news/business/10901786",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
+      "company": "(주)에너리치",
+      "date": "",
+      "year": "",
+      "text": "국내 다수 중소기업에 수전해용 Ti-PTL 납품(2025.11.12 보도 이전, 최초 납품일 미상)",
+      "display_text": "(발생일 미상) 국내 다수 중소기업에 수전해용 Ti-PTL 납품(2025.11.12 보도 이전, 최초 납품일 미상)",
+      "tag": "판로개척",
+      "url": "https://www.mt.co.kr/policy/2025/11/12/2025111212403914158",
       "evidence": true,
       "source_kind": "approved"
     }
