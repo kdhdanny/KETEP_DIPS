@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T09:13:00+09:00",
+  "updated_at": "2026-12-03T14:31:00+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -3028,6 +3028,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "주식회사 코솔러스",
+      "date": "2025",
+      "year": "2025",
+      "text": "2025 딥테크 밸류업 프로그램 선정 및 HS효성·HS효성첨단소재와 탄소복합재용 레진 관련 기술 협업(2026.03.05 보도, 협업 완료일 미공개)",
+      "display_text": "(’25년) 2025 딥테크 밸류업 프로그램 선정 및 HS효성·HS효성첨단소재와 탄소복합재용 레진 관련 기술 협업(2026.03.05 보도, 협업 완료일 미공개)",
+      "tag": "판로개척",
+      "url": "https://www.mk.co.kr/news/all/11979496",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "핵사에너지 주식회사",
       "date": "2024-12-17",
       "year": "2024",
@@ -3985,6 +3996,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 코솔러스",
+      "date": "2024-05",
+      "year": "2024",
+      "text": "연구개발특구 전략기술 연구성과 사업화 사업 수주(Co·Ni 회수용 추출제 개발)",
+      "display_text": "(’24.5월) 연구개발특구 전략기술 연구성과 사업화 사업 수주(Co·Ni 회수용 추출제 개발)",
+      "tag": "기술개발",
+      "url": "https://kr.cosolus.com/733253277",
+      "evidence": true,
+      "source_kind": "approved"
+    },
+    {
       "company": "주식회사 리하베스트",
       "date": "2024-04-22",
       "year": "2024",
@@ -4027,6 +4049,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel"
+    },
+    {
+      "company": "주식회사 코솔러스",
+      "date": "2024-03",
+      "year": "2024",
+      "text": "전북테크노파크 이차전지 기업역량강화 지원사업 수주(Mn 회수용 추출제 개발)",
+      "display_text": "(’24.3월) 전북테크노파크 이차전지 기업역량강화 지원사업 수주(Mn 회수용 추출제 개발)",
+      "tag": "기술개발",
+      "url": "https://kr.cosolus.com/733253277",
+      "evidence": true,
+      "source_kind": "approved"
     },
     {
       "company": "주식회사 스타스테크",
