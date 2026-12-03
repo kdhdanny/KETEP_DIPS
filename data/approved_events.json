@@ -1,7 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T08:40:47+09:00",
+  "updated_at": "2026-12-03T23:57:10.033+00:00",
   "events": [
+    {
+      "company": "주식회사 그린다",
+      "date": "2026-12-03",
+      "year": "2026",
+      "text": "2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상",
+      "display_text": "(’26.12월 3일) 2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상",
+      "tag": "수상",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306438",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
     {
       "company": "플렉셀스페이스 주식회사",
       "date": "2026-11-11",
@@ -1451,17 +1462,6 @@
       "display_text": "(’26년) 일본 메이지(Meiji) 유화 테스트 성과를 바탕으로 정식 장비 발주 확보(2026.2.11 보도 기준, 발주일 미공개)",
       "tag": "판로개척",
       "url": "https://wowtale.net/2026/02/11/254510/",
-      "evidence": true,
-      "source_kind": "auto_verified"
-    },
-    {
-      "company": "주식회사 그린다",
-      "date": "2026",
-      "year": "2026",
-      "text": "2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상(12월 3일 보도, 정확한 시상일 미확인)",
-      "display_text": "(’26년) 2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상(12월 3일 보도, 정확한 시상일 미확인)",
-      "tag": "수상",
-      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306438",
       "evidence": true,
       "source_kind": "auto_verified"
     },
