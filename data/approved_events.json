@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T14:31:00+09:00",
+  "updated_at": "2026-12-04T08:40:47+09:00",
   "events": [
     {
       "company": "플렉셀스페이스 주식회사",
@@ -1451,6 +1451,17 @@
       "display_text": "(’26년) 일본 메이지(Meiji) 유화 테스트 성과를 바탕으로 정식 장비 발주 확보(2026.2.11 보도 기준, 발주일 미공개)",
       "tag": "판로개척",
       "url": "https://wowtale.net/2026/02/11/254510/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 그린다",
+      "date": "2026",
+      "year": "2026",
+      "text": "2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상(12월 3일 보도, 정확한 시상일 미확인)",
+      "display_text": "(’26년) 2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상(12월 3일 보도, 정확한 시상일 미확인)",
+      "tag": "수상",
+      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306438",
       "evidence": true,
       "source_kind": "auto_verified"
     },
@@ -3237,6 +3248,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "(주)피엠아이바이오텍",
+      "date": "2024-12",
+      "year": "2024",
+      "text": "굴패각 유래 이산화탄소 재활용 용액공정 기반 수산화칼슘 및 소석회 생산기술 해양수산 신기술(NET) 인증(2024-19)",
+      "display_text": "(’24.12월) 굴패각 유래 이산화탄소 재활용 용액공정 기반 수산화칼슘 및 소석회 생산기술 해양수산 신기술(NET) 인증(2024-19)",
+      "tag": "인증",
+      "url": "https://www.konetic.or.kr/user/T/TC/TC004_R01.do?cntnsId=TC000004&cntnsSn=1929",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "핵사에너지 주식회사",
       "date": "2024-11-30",
       "year": "2024",
@@ -4183,6 +4205,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 그린다",
+      "date": "2024",
+      "year": "2024",
+      "text": "음식물폐기물 종합재활용업 허가 취득 및 튀김부스러기 자원화 상업화",
+      "display_text": "(’24년) 음식물폐기물 종합재활용업 허가 취득 및 튀김부스러기 자원화 상업화",
+      "tag": "인증",
+      "url": "https://www.hankyung.com/article/202611171237G",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "(주)에이브람스",
       "date": "2023-12",
       "year": "2023",
@@ -5028,6 +5061,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "(주)피엠아이바이오텍",
+      "date": "2022-07",
+      "year": "2022",
+      "text": "친환경 자원화 시설 준공",
+      "display_text": "(’22.7월) 친환경 자원화 시설 준공",
+      "tag": "기술개발",
+      "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1053326&cbIdx=310&streFileNm=0a87d5b7-a4a4-4843-a743-5e688004d691.pdf#page=84",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "(주)뉴라이즌",
