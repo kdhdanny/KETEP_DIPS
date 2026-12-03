@@ -2,20 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-02T08:39:34+09:00",
+  "last_checked_at": "2026-12-04T08:40:47+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 기업 41개 및 성과 488건 조회",
+    "GitHub 41개 기업 및 기존 성과 498건",
     "41개 기업명 8개 그룹 최근 14일 검색",
-    "뉴스톱 퍼스트랩 투자 원문 재조회, The VC 워터베이션·이유씨엔씨·퍼스트랩",
-    "벤처로그 피엠아이바이오텍·퍼스트랩, TIPS 공식 사이트, 바이오룸·에코리뉴 공식 자료"
+    "투데이에너지, 한경ESG, 코네틱, 해양수산부, 중기부 스케일업 팁스 자료, 뉴스톱, 플렉셀스페이스 공식 LinkedIn"
   ],
-  "added_event_count": 0,
-  "total_event_count": 498,
-  "last_update_at": "2026-12-03T14:31:00+09:00",
+  "added_event_count": 4,
+  "total_event_count": 502,
+  "last_update_at": "2026-12-04T08:40:47+09:00",
   "status": "partial",
-  "notes": "그룹 검색 및 일부 원문 확인. 워터베이션 공식몰 기존 등록 확인. 퍼스트랩 35억원 납입 완료 미확인, 퍼스트랩·피엠아이바이오텍 TIPS 개별 공식 선정 자료 미확보로 보류. 기업별 전수 검증 미완료.",
+  "notes": "그린다 2건 및 피엠아이바이오텍 2건 등록. 퍼스트랩 투자 납입 미확인 보류. 기업별 전수 검색 및 The VC 개별 조회 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
