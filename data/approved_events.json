@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T23:57:10.033+00:00",
+  "updated_at": "2026-12-06T08:50:34+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -1895,6 +1895,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "에코리뉴 주식회사",
+      "date": "2025-11",
+      "year": "2025",
+      "text": "물산업 혁신 창업대전 장려상 수상",
+      "display_text": "(’25.11월) 물산업 혁신 창업대전 장려상 수상",
+      "tag": "수상",
+      "url": "https://www.ecorenew.co.kr/company/history.php",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "알머티리얼즈 주식회사",
       "date": "2025-10-21",
       "year": "2025",
@@ -2014,6 +2025,17 @@
       "url": "https://www.mt.co.kr/industry/2025/10/14/2025101415511960577",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-10",
+      "year": "2025",
+      "text": "고양 IR데이 비욘드챌린지 고양특례시장상 수상",
+      "display_text": "(’25.10월) 고양 IR데이 비욘드챌린지 고양특례시장상 수상",
+      "tag": "수상",
+      "url": "https://regentni.co.kr/?bmode=view&idx=170843402&q=YToyOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjtzOjQ6InBhZ2UiO2k6Mjt9&t=board",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 피엠에너지솔루션",
@@ -2401,6 +2423,17 @@
       "source_kind": "source_excel"
     },
     {
+      "company": "주식회사 그래비스",
+      "date": "2025-06",
+      "year": "2025",
+      "text": "이대목동병원 Open Lab 참여기업 선정",
+      "display_text": "(’25.6월) 이대목동병원 Open Lab 참여기업 선정",
+      "tag": "기술개발",
+      "url": "https://www.grabis.co.kr/company/history",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 이유씨엔씨",
       "date": "2025-05-26",
       "year": "2025",
@@ -2564,6 +2597,17 @@
       "url": "https://fliphtml5.com/dfenk/jhwn/%E1%84%92%E1%85%A1%E1%86%AB%E1%84%80%E1%85%AE%E1%86%A8%E1%84%8C%E1%85%A1%E1%84%83%E1%85%A9%E1%86%BC%E1%84%8E%E1%85%A1%E1%84%80%E1%85%A9%E1%86%BC%E1%84%92%E1%85%A1%E1%86%A8%E1%84%92%E1%85%AC_2025%E1%84%8E%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A8%E1%84%92%E1%85%A1%E1%86%A8%E1%84%89%E1%85%AE%E1%86%AF%E1%84%83%E1%85%A2%E1%84%92%E1%85%AC_%E1%84%82%E1%85%A9%E1%86%AB%E1%84%86%E1%85%AE%E1%86%AB%E1%84%8C%E1%85%B5%E1%86%B8/25/",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "에코리뉴 주식회사",
+      "date": "2025-05",
+      "year": "2025",
+      "text": "직무발명보상 우수기업 인증",
+      "display_text": "(’25.5월) 직무발명보상 우수기업 인증",
+      "tag": "인증",
+      "url": "https://www.ecorenew.co.kr/company/history.php",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 에모닉",
@@ -4667,6 +4711,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "주식회사 엘포톤",
+      "date": "2023-04",
+      "year": "2023",
+      "text": "200mW급 UV LED 개발",
+      "display_text": "(’23.4월) 200mW급 UV LED 개발",
+      "tag": "기술개발",
+      "url": "https://www.elphoton.com/sub/profile.php",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "알머티리얼즈 주식회사",
       "date": "2023-03-30",
       "year": "2023",
@@ -5050,6 +5105,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "주식회사 그래비스",
+      "date": "2022-09",
+      "year": "2022",
+      "text": "식품의약품안전처 체외진단의료기기 제조허가 취득",
+      "display_text": "(’22.9월) 식품의약품안전처 체외진단의료기기 제조허가 취득",
+      "tag": "인증",
+      "url": "https://www.grabis.co.kr/company/history",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 아미스트",
@@ -5446,6 +5512,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "주식회사 그래비스",
+      "date": "2018-08",
+      "year": "2018",
+      "text": "특허 기술이전 2건 완료",
+      "display_text": "(’18.8월) 특허 기술이전 2건 완료",
+      "tag": "기술개발",
+      "url": "https://www.grabis.co.kr/company/history",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 스타스테크",
