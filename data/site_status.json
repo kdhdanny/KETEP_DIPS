@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-04T08:40:47+09:00",
+  "last_checked_at": "2026-12-06T08:50:34+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 41개 기업 및 기존 성과 498건",
+    "GitHub 기업 41개 및 기존 성과 502건",
     "41개 기업명 8개 그룹 최근 14일 검색",
-    "투데이에너지, 한경ESG, 코네틱, 해양수산부, 중기부 스케일업 팁스 자료, 뉴스톱, 플렉셀스페이스 공식 LinkedIn"
+    "엘포톤 국영문 공식 연혁, 그래비스·에코리뉴·리젠티앤아이 공식 연혁, 뉴스톱 퍼스트랩, 플렉셀스페이스 LinkedIn"
   ],
-  "added_event_count": 4,
-  "total_event_count": 502,
-  "last_update_at": "2026-12-04T08:40:47+09:00",
+  "added_event_count": 7,
+  "total_event_count": 509,
+  "last_update_at": "2026-12-06T08:50:34+09:00",
   "status": "partial",
-  "notes": "그린다 2건 및 피엠아이바이오텍 2건 등록. 퍼스트랩 투자 납입 미확인 보류. 기업별 전수 검색 및 The VC 개별 조회 미완료.",
+  "notes": "과거 미등록 성과 7건 추가. 퍼스트랩 투자 납입 미확인, 플렉셀스페이스 방문은 협약 미확인. 기업별 전수 검색 및 The VC 개별 조회 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
