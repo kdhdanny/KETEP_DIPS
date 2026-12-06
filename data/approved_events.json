@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:50:34+09:00",
+  "updated_at": "2026-12-07T08:45:33+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -2434,6 +2434,28 @@
       "source_kind": "auto_verified"
     },
     {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2025-06",
+      "year": "2025",
+      "text": "중소벤처기업부 스케일업 팁스 선정",
+      "display_text": "(’25.6월) 중소벤처기업부 스케일업 팁스 선정",
+      "tag": "기술개발",
+      "url": "https://kr.flexellspace.com/company",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2025-06",
+      "year": "2025",
+      "text": "IBK창공 대전 8기 선정",
+      "display_text": "(’25.6월) IBK창공 대전 8기 선정",
+      "tag": "판로개척",
+      "url": "https://kr.flexellspace.com/company",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 이유씨엔씨",
       "date": "2025-05-26",
       "year": "2025",
@@ -2619,6 +2641,17 @@
       "url": "https://patents.google.com/patent/KR102798466B1/ko",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "쏠레케미칼주식회사",
+      "date": "2025-04-11",
+      "year": "2025",
+      "text": "불소와 세라믹을 포함하는 코팅제 제조방법 특허 등록(KR102793557B1)",
+      "display_text": "(’25.4월 11일) 불소와 세라믹을 포함하는 코팅제 제조방법 특허 등록(KR102793557B1)",
+      "tag": "기술개발",
+      "url": "https://patents.google.com/patent/KR20240001909A/en",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "(주)에이브람스",
@@ -2982,6 +3015,17 @@
       "url": "https://www.eucnc.co.kr/kr/company/history.php",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2025-01",
+      "year": "2025",
+      "text": "KDB산업은행 NextONE 선정",
+      "display_text": "(’25.1월) KDB산업은행 NextONE 선정",
+      "tag": "판로개척",
+      "url": "https://kr.flexellspace.com/company",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 퍼스트랩",
@@ -3853,6 +3897,17 @@
       "source_kind": "auto_verified"
     },
     {
+      "company": "쏠레케미칼주식회사",
+      "date": "2024-06-18",
+      "year": "2024",
+      "text": "직무발명보상 우수기업 인증 획득",
+      "display_text": "(’24.6월 18일) 직무발명보상 우수기업 인증 획득",
+      "tag": "인증",
+      "url": "https://www.solechemical.com/42",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "(주)에이브람스",
       "date": "2024-06",
       "year": "2024",
@@ -3972,6 +4027,17 @@
       "url": "https://www.hannovermesse.de/apollo/hannover_messe_2025/obs/Binary/A1434312/ACOT_Brochure.pdf",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "쏠레케미칼주식회사",
+      "date": "2024-05-09",
+      "year": "2024",
+      "text": "연구개발전담부서 인정 획득",
+      "display_text": "(’24.5월 9일) 연구개발전담부서 인정 획득",
+      "tag": "인증",
+      "url": "https://www.solechemical.com/42",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "(주)에이브람스",
@@ -5358,6 +5424,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "쏠레케미칼주식회사",
+      "date": "2021-04-19",
+      "year": "2021",
+      "text": "여성기업 확인서 취득",
+      "display_text": "(’21.4월 19일) 여성기업 확인서 취득",
+      "tag": "인증",
+      "url": "https://www.solechemical.com/42",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "휴마스터",
