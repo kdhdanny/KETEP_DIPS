@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T08:45:33+09:00",
+  "updated_at": "2026-12-08T08:47:10+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -10,6 +10,17 @@
       "display_text": "(’26.12월 3일) 2026 환경·자원·에너지 대상 금상(한국환경산업기술원 원장상) 수상",
       "tag": "수상",
       "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306438",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "카본밸류",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "설명 가능한 AI 기반 실시간 공정 상태평가·이상진단 시스템 개발(12월 7일 발표, 현장 실증 완료 아님)",
+      "display_text": "(’26.12월) 설명 가능한 AI 기반 실시간 공정 상태평가·이상진단 시스템 개발(12월 7일 발표, 현장 실증 완료 아님)",
+      "tag": "기술개발",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300175",
       "evidence": true,
       "source_kind": "auto_verified"
     },
@@ -2225,6 +2236,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-08",
+      "year": "2025",
+      "text": "중소벤처기업부 TIPS 선정",
+      "display_text": "(’25.8월) 중소벤처기업부 TIPS 선정",
+      "tag": "기술개발",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 이유씨엔씨",
       "date": "2025-07-18",
       "year": "2025",
@@ -2885,6 +2907,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-03",
+      "year": "2025",
+      "text": "국토교통부 스마트 건설기술 실검증 연구 지원사업 선정",
+      "display_text": "(’25.3월) 국토교통부 스마트 건설기술 실검증 연구 지원사업 선정",
+      "tag": "기술개발",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "쏠레케미칼주식회사",
       "date": "2025-02-20",
       "year": "2025",
@@ -3466,6 +3499,17 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2024-11",
+      "year": "2024",
+      "text": "국토교통부 스마트건설 창업 아이디어 공모전 우수상 수상",
+      "display_text": "(’24.11월) 국토교통부 스마트건설 창업 아이디어 공모전 우수상 수상",
+      "tag": "수상",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 이유씨엔씨",
