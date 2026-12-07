@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-07T08:45:33+09:00",
+  "last_checked_at": "2026-12-08T08:47:10+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 기업 41개 및 기존 성과 509건",
+    "GitHub 기업 41개 및 기존 성과 516건",
     "41개 기업명 8개 그룹 최근 14일 검색",
-    "플렉셀스페이스 공식 연혁·LinkedIn, 쏠레케미칼 공식 인증현황·특허 공개자료, 뉴스톱 퍼스트랩"
+    "한국경제TV 카본밸류, 리젠티앤아이 공식 연혁, 플렉셀스페이스 LinkedIn, 엘포톤 및 리하베스트 공식 홈페이지, 고용24"
   ],
-  "added_event_count": 7,
-  "total_event_count": 516,
-  "last_update_at": "2026-12-07T08:45:33+09:00",
+  "added_event_count": 4,
+  "total_event_count": 520,
+  "last_update_at": "2026-12-08T08:47:10+09:00",
   "status": "partial",
-  "notes": "과거 성과 7건 등록. 퍼스트랩 투자 납입 미확인, 플렉셀스페이스 방문 협약 미확인. 기업별 전수 검색 및 The VC 개별 조회 미완료.",
+  "notes": "카본밸류 1건 및 리젠티앤아이 3건 등록. Airbus 방문은 계약 미확인으로 제외. 기업별 전수 및 The VC 개별 검증 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
