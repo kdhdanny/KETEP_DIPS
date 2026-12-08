@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T08:47:10+09:00",
+  "updated_at": "2026-12-09T08:29:39.205+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -1686,6 +1686,17 @@
       "source_kind": "source_excel_timeline"
     },
     {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-12",
+      "year": "2025",
+      "text": "인천 산업경제 유공 중소벤처기업진흥공단 이사장 표창",
+      "display_text": "(’25.12월) 인천 산업경제 유공 중소벤처기업진흥공단 이사장 표창",
+      "tag": "수상",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "핵사에너지 주식회사",
       "date": "2025-11-08",
       "year": "2025",
@@ -2654,6 +2665,17 @@
       "source_kind": "auto_verified"
     },
     {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-05",
+      "year": "2025",
+      "text": "중소벤처기업부 초기창업패키지 선정",
+      "display_text": "(’25.5월) 중소벤처기업부 초기창업패키지 선정",
+      "tag": "기술개발",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 에모닉",
       "date": "2025-04-23",
       "year": "2025",
@@ -3376,6 +3398,28 @@
       "display_text": "(’24.12월) 굴패각 유래 이산화탄소 재활용 용액공정 기반 수산화칼슘 및 소석회 생산기술 해양수산 신기술(NET) 인증(2024-19)",
       "tag": "인증",
       "url": "https://www.konetic.or.kr/user/T/TC/TC004_R01.do?cntnsId=TC000004&cntnsSn=1929",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2024-12",
+      "year": "2024",
+      "text": "인천광역시 벤처창업 유공 인천광역시장 표창",
+      "display_text": "(’24.12월) 인천광역시 벤처창업 유공 인천광역시장 표창",
+      "tag": "수상",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2024-12",
+      "year": "2024",
+      "text": "한국뉴욕주립대학교 가족기업 협약 체결",
+      "display_text": "(’24.12월) 한국뉴욕주립대학교 가족기업 협약 체결",
+      "tag": "MOU",
+      "url": "https://regentni.co.kr/",
       "evidence": true,
       "source_kind": "auto_verified"
     },
@@ -4181,6 +4225,17 @@
       "url": "https://kr.cosolus.com/733253277",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2024-05",
+      "year": "2024",
+      "text": "인천 혁신 Plus+100 기업 인증(기술보증기금)",
+      "display_text": "(’24.5월) 인천 혁신 Plus+100 기업 인증(기술보증기금)",
+      "tag": "인증",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 리하베스트",
