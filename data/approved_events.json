@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T08:29:39.205+09:00",
+  "updated_at": "2026-12-11T08:08:21.279+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -21,6 +21,50 @@
       "display_text": "(’26.12월) 설명 가능한 AI 기반 실시간 공정 상태평가·이상진단 시스템 개발(12월 7일 발표, 현장 실증 완료 아님)",
       "tag": "기술개발",
       "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300175",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "경기도지사 감사패 수상(기업 공식 발표, 정확한 일자 미확인)",
+      "display_text": "(’26.12월) 경기도지사 감사패 수상(기업 공식 발표, 정확한 일자 미확인)",
+      "tag": "수상",
+      "url": "https://kr.linkedin.com/company/flexellspace",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "의왕시 우수 중소기업 선정(기업 공식 발표, 정확한 일자 미확인)",
+      "display_text": "(’26.12월) 의왕시 우수 중소기업 선정(기업 공식 발표, 정확한 일자 미확인)",
+      "tag": "수상",
+      "url": "https://kr.linkedin.com/company/flexellspace",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "오후두시랩 주식회사",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "문화체육관광부 여가친화기업 재인증 획득(12월 10일 보도)",
+      "display_text": "(’26.12월) 문화체육관광부 여가친화기업 재인증 획득(12월 10일 보도)",
+      "tag": "인증",
+      "url": "https://www.venturesquare.net/1135706/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "오후두시랩 주식회사",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "성평등가족부 가족친화기업 재인증 획득(12월 10일 보도)",
+      "display_text": "(’26.12월) 성평등가족부 가족친화기업 재인증 획득(12월 10일 보도)",
+      "tag": "인증",
+      "url": "https://www.venturesquare.net/1135706/",
       "evidence": true,
       "source_kind": "auto_verified"
     },
