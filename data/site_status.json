@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-11T08:08:21.279+09:00",
+  "last_checked_at": "2026-12-12T08:57:08.036+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 기업 41개 및 기존 성과 525건",
-    "41개 기업명 8개 그룹 최근 14일 검색",
-    "플렉셀스페이스 공식 LinkedIn, 벤처스퀘어, 리젠티앤아이·이유씨엔씨 공식 홈페이지, 푸드이음"
+    "GitHub 기업 41개 및 기존 성과 529건",
+    "41개 기업명 8개 그룹 최근 14일 웹 검색",
+    "에이빙뉴스, 오후두시랩 LinkedIn, 바이라인네트워크, 한국벤처캐피탈협회, 채용공고"
   ],
-  "added_event_count": 4,
+  "added_event_count": 0,
   "total_event_count": 529,
   "last_update_at": "2026-12-11T08:08:21.279+09:00",
   "status": "partial",
-  "notes": "플렉셀스페이스 2건, 오후두시랩 2건 등록. 정확한 발생일 미확인으로 월 단위 등록. 기업별 공식·정부·The VC 전수 검증 미완료.",
+  "notes": "핵사에너지 COMEUP 기술 소개는 신규 계약·출시 미확인으로 보류. 오후두시랩 재인증 중복. 기업별 공식·정부·The VC 및 과거 성과 전수 검증 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
