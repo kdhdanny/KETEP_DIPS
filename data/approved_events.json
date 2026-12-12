@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T08:08:21.279+09:00",
+  "updated_at": "2026-12-13T08:19:22.897+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -1378,6 +1378,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2026-02",
+      "year": "2026",
+      "text": "국제우주정거장(ISS) MISSE 프로그램 태양전지 내구성 검증 계약 체결(2월 2일 발표, 실증 완료 아님)",
+      "display_text": "(’26.02월) 국제우주정거장(ISS) MISSE 프로그램 태양전지 내구성 검증 계약 체결(2월 2일 발표, 실증 완료 아님)",
+      "tag": "기술개발",
+      "url": "https://kr.flexellspace.com/PRESS-RELEASES",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 그린다",
       "date": "2026-01",
       "year": "2026",
@@ -2423,6 +2434,17 @@
       "source_kind": "approved"
     },
     {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-07",
+      "year": "2025",
+      "text": "IBK창공 혁신기업 선정",
+      "display_text": "(’25.07월) IBK창공 혁신기업 선정",
+      "tag": "판로개척",
+      "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사 엘포톤",
       "date": "2025-06-22",
       "year": "2025",
@@ -3123,6 +3145,17 @@
       "display_text": "(’25.1월) KDB산업은행 NextONE 선정",
       "tag": "판로개척",
       "url": "https://kr.flexellspace.com/company",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 리젠티앤아이",
+      "date": "2025-01",
+      "year": "2025",
+      "text": "한국건설기술연구원 패밀리 기업 선정",
+      "display_text": "(’25.01월) 한국건설기술연구원 패밀리 기업 선정",
+      "tag": "기술개발",
+      "url": "https://regentni.co.kr/",
       "evidence": true,
       "source_kind": "auto_verified"
     },
