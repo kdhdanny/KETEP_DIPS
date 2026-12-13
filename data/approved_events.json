@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T08:19:22.897+09:00",
+  "updated_at": "2026-12-14T08:50:08.143+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -1532,6 +1532,17 @@
       "source_kind": "auto_verified"
     },
     {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2026",
+      "year": "2026",
+      "text": "제61회 발명의 날 산업통상부 장관 표창 수상(기업 공식 수상내역, 정확한 수상일 미확인)",
+      "display_text": "(’26년) 제61회 발명의 날 산업통상부 장관 표창 수상(기업 공식 수상내역, 정확한 수상일 미확인)",
+      "tag": "수상",
+      "url": "https://eucnc.co.kr/kr/index.php",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
       "company": "주식회사포어시스",
       "date": "2025-12-10",
       "year": "2025",
@@ -1748,6 +1759,17 @@
       "display_text": "(’25.12월) 인천 산업경제 유공 중소벤처기업진흥공단 이사장 표창",
       "tag": "수상",
       "url": "https://regentni.co.kr/",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2025-12",
+      "year": "2025",
+      "text": "대한민국 우수특허 우주항공 대상 수상",
+      "display_text": "(’25.12월) 대한민국 우수특허 우주항공 대상 수상",
+      "tag": "수상",
+      "url": "https://gg-climatetechstartup.oopy.io/flexellspace",
       "evidence": true,
       "source_kind": "auto_verified"
     },
