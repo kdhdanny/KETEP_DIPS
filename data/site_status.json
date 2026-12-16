@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-15T08:08:34+09:00",
+  "last_checked_at": "2026-12-17T08:34:18.184+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 기업 41개 및 성과 DB 534건, 상태 파일",
-    "41개 기업명 8개 그룹 최근 14일 웹 검색",
-    "국제뉴스, AVING, 플렉셀스페이스 공식 보도자료 및 LinkedIn, 한국벤처캐피탈협회, 채용공고, DB114"
+    "GitHub 최신 기업 목록 41개 및 성과 DB, 상태 파일",
+    "41개 기업명 8개 그룹 최근 14일 검색",
+    "비즈니스코리아, 국토일보, 벤처스퀘어, 땡스카본 공식 뉴스레터, 한국환경산업기술원, 코네틱"
   ],
-  "added_event_count": 0,
-  "total_event_count": 534,
-  "last_update_at": "2026-12-14T08:50:08.143+09:00",
+  "added_event_count": 1,
+  "total_event_count": 535,
+  "last_update_at": "2026-12-17T08:34:11.533+09:00",
   "status": "partial",
-  "notes": "그룹 검색 수행, 기업별 공식·정부·The VC 및 해외 전수 검증 미완료. 카본밸류 및 플렉셀스페이스 기존 성과 중복, 핵사에너지 전시 소개는 확정 신규 실적 미확인. 워터베이션 통신판매업 등록은 공개 성과로 추가하지 않음. 기존 DB 정렬 확인.",
+  "notes": "땡스카본 아이소메트릭 공급자 계약 1건 추가, 정확한 체결일 미공개로 월 단위 기록. 기업별 공식·정부·해외·The VC 전수 검증 미완료. 오후두시랩 연구용역 완료일 추가 확인 필요.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
