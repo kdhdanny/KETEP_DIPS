@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T08:34:11.533+09:00",
+  "updated_at": "2026-12-18T08:13:41.498+09:00",
   "events": [
     {
       "company": "주식회사 그린다",
@@ -782,6 +782,39 @@
       "url": "",
       "evidence": false,
       "source_kind": "source_excel_timeline"
+    },
+    {
+      "company": "핵사에너지 주식회사",
+      "date": "2026-07",
+      "year": "2026",
+      "text": "2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "display_text": "(’26.7월) 2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "tag": "판로개척",
+      "url": "https://www.neudive.com/post/%EB%89%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C-2026%EB%85%84%EB%8F%84-%EC%A0%9C2%EC%B0%A8-%ED%98%81%EC%8B%A0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4-1000-%EC%84%A0%EC%A0%95",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 코솔러스",
+      "date": "2026-07",
+      "year": "2026",
+      "text": "2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "display_text": "(’26.7월) 2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "tag": "판로개척",
+      "url": "https://www.neudive.com/post/%EB%89%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C-2026%EB%85%84%EB%8F%84-%EC%A0%9C2%EC%B0%A8-%ED%98%81%EC%8B%A0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4-1000-%EC%84%A0%EC%A0%95",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "에코넥트 주식회사",
+      "date": "2026-07",
+      "year": "2026",
+      "text": "2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "display_text": "(’26.7월) 2026년도 제2차 혁신 프리미어 1000 기후에너지환경부 선정(7월 20일 선정 결과 발표)",
+      "tag": "판로개척",
+      "url": "https://www.neudive.com/post/%EB%89%B4%EB%8B%A4%EC%9D%B4%EB%B8%8C-2026%EB%85%84%EB%8F%84-%EC%A0%9C2%EC%B0%A8-%ED%98%81%EC%8B%A0-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4-1000-%EC%84%A0%EC%A0%95",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 퍼스트랩",
