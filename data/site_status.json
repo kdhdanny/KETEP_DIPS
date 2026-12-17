@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-17T08:34:18.184+09:00",
+  "last_checked_at": "2026-12-18T08:13:50.731+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 최신 기업 목록 41개 및 성과 DB, 상태 파일",
+    "GitHub 최신 기업 목록 및 성과 DB, 상태 파일",
     "41개 기업명 8개 그룹 최근 14일 검색",
-    "비즈니스코리아, 국토일보, 벤처스퀘어, 땡스카본 공식 뉴스레터, 한국환경산업기술원, 코네틱"
+    "금융위원회, 뉴다이브 선정기업 명단, 핵사에너지 공식 홈페이지, The VC, 그린포스트코리아, 땡스카본 공식 LinkedIn 및 뉴스레터, 비즈페이퍼"
   ],
-  "added_event_count": 1,
-  "total_event_count": 535,
-  "last_update_at": "2026-12-17T08:34:11.533+09:00",
+  "added_event_count": 3,
+  "total_event_count": 538,
+  "last_update_at": "2026-12-18T08:13:41.498+09:00",
   "status": "partial",
-  "notes": "땡스카본 아이소메트릭 공급자 계약 1건 추가, 정확한 체결일 미공개로 월 단위 기록. 기업별 공식·정부·해외·The VC 전수 검증 미완료. 오후두시랩 연구용역 완료일 추가 확인 필요.",
+  "notes": "혁신 프리미어 1000 선정 누락 3건 추가. 땡스카본 환경경제대상 수상 시점 및 피엠아이바이오텍 인증 발급일 추가 확인 필요. 기업별 전수 검증 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
