@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-18T08:13:50.731+09:00",
+  "last_checked_at": "2026-12-19T08:47:09.006+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
-    "GitHub 최신 기업 목록 및 성과 DB, 상태 파일",
-    "41개 기업명 8개 그룹 최근 14일 검색",
-    "금융위원회, 뉴다이브 선정기업 명단, 핵사에너지 공식 홈페이지, The VC, 그린포스트코리아, 땡스카본 공식 LinkedIn 및 뉴스레터, 비즈페이퍼"
+    "GitHub 최신 파일 3개",
+    "41개 기업명 8개 그룹 최근 14일 웹 검색",
+    "국토일보 주최 행사 안내 및 수상자 명단, 그린포스트코리아, 비즈페이퍼, 일부 기업 공식 홈페이지, The VC 대상 검색(유효 결과 미확보)"
   ],
-  "added_event_count": 3,
-  "total_event_count": 538,
-  "last_update_at": "2026-12-18T08:13:41.498+09:00",
+  "added_event_count": 1,
+  "total_event_count": 539,
+  "last_update_at": "2026-12-19T08:47:01.639+09:00",
   "status": "partial",
-  "notes": "혁신 프리미어 1000 선정 누락 3건 추가. 땡스카본 환경경제대상 수상 시점 및 피엠아이바이오텍 인증 발급일 추가 확인 필요. 기업별 전수 검증 미완료.",
+  "notes": "이유씨엔씨 건설문화대상 장관상 1건 추가 및 정렬 검증. 땡스카본 환경경제대상 발생월 미확정, 피엠아이바이오텍 인증 발급일 미확정. 개별 전수 검증 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
