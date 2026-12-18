@@ -1,7 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T08:13:41.498+09:00",
+  "updated_at": "2026-12-19T08:47:01.639+09:00",
   "events": [
+    {
+      "company": "주식회사 이유씨엔씨",
+      "date": "2026-12-18",
+      "year": "2026",
+      "text": "제22회 2026 대한민국 건설문화대상 국토교통부 장관상 수상",
+      "display_text": "(’26.12월 18일) 제22회 2026 대한민국 건설문화대상 국토교통부 장관상 수상",
+      "tag": "수상",
+      "url": "https://www.ikld.kr/news/articleView.html?idxno=346175",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
     {
       "company": "주식회사 그린다",
       "date": "2026-12-03",
