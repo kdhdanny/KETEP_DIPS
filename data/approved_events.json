@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T08:47:01.639+09:00",
+  "updated_at": "2026-12-20T08:10:33.055+09:00",
   "events": [
     {
       "company": "주식회사 이유씨엔씨",
@@ -10,6 +10,17 @@
       "display_text": "(’26.12월 18일) 제22회 2026 대한민국 건설문화대상 국토교통부 장관상 수상",
       "tag": "수상",
       "url": "https://www.ikld.kr/news/articleView.html?idxno=346175",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "핵사에너지 주식회사",
+      "date": "2026-12-11",
+      "year": "2026",
+      "text": "올해의 K-스타트업 2026 왕중왕전 우수상 수상",
+      "display_text": "(’26.12월 11일) 올해의 K-스타트업 2026 왕중왕전 우수상 수상",
+      "tag": "수상",
+      "url": "https://www.yna.co.kr/view/AKR20261211060700030",
       "evidence": true,
       "source_kind": "auto_verified"
     },
@@ -87,6 +98,28 @@
       "display_text": "('26.12월) 글로벌 탄소 인증기관 아이소메트릭(Isometric)과 벼농사 메탄 감축사업 인증 및 탄소 크레딧 발행을 위한 공급자 계약 체결",
       "tag": "판로개척",
       "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283846",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "카본밸류",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "포항산업과학연구원(RIST)에 RPB 기반 CO₂ 포집 연구용 장비 최종 납품(12월 16일 발표, 메탄올 생산 실증 완료 아님)",
+      "display_text": "(’26.12월) 포항산업과학연구원(RIST)에 RPB 기반 CO₂ 포집 연구용 장비 최종 납품(12월 16일 발표, 메탄올 생산 실증 완료 아님)",
+      "tag": "판로개척",
+      "url": "https://biz.heraldcorp.com/article/10971484",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 퍼스트랩",
+      "date": "2026-11-30",
+      "year": "2026",
+      "text": "후속 투자 35억 원 납입 완료(시리즈 A 추가 15억 원 추진분 제외)",
+      "display_text": "(’26.11월 30일) 후속 투자 35억 원 납입 완료(시리즈 A 추가 15억 원 추진분 제외)",
+      "tag": "투자",
+      "url": "https://career.innoforest.co.kr/jobs/11467",
       "evidence": true,
       "source_kind": "auto_verified"
     },
@@ -1594,6 +1627,17 @@
       "display_text": "(’26년) 제61회 발명의 날 산업통상부 장관 표창 수상(기업 공식 수상내역, 정확한 수상일 미확인)",
       "tag": "수상",
       "url": "https://eucnc.co.kr/kr/index.php",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "땡스카본 주식회사",
+      "date": "2026",
+      "year": "2026",
+      "text": "2026 환경경제대상 녹색기술대상(기후에너지환경부 장관상) 수상(12월 9일 보도, 수상일 미확인)",
+      "display_text": "(’26) 2026 환경경제대상 녹색기술대상(기후에너지환경부 장관상) 수상(12월 9일 보도, 수상일 미확인)",
+      "tag": "수상",
+      "url": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308306",
       "evidence": true,
       "source_kind": "auto_verified"
     },
