@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-20T08:10:38.874+09:00",
+  "last_checked_at": "2026-12-21T08:50:45+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
     "GitHub 최신 파일 3개",
-    "41개 기업명 8개 그룹 최근 14일 웹 검색",
-    "헤럴드경제, 파이낸스투데이, 비즈니스코리아, 연합뉴스, 뉴시스, AVING, 그린포스트코리아, 기업 LinkedIn, 투자자 공개 레터, 혁신의숲, 중기부 및 창업진흥원, The VC 대상 검색(유효 결과 미확보)"
+    "41개 기업명 8개 그룹 최근 14일 검색",
+    "플렉셀스페이스 공식 연혁, 우주항공청, 국방기술진흥연구소, KOTRA, 땡스카본 공식 뉴스레터, THE VC 플렉셀스페이스"
   ],
-  "added_event_count": 4,
-  "total_event_count": 543,
-  "last_update_at": "2026-12-20T08:10:33.055+09:00",
+  "added_event_count": 1,
+  "total_event_count": 544,
+  "last_update_at": "2026-12-21T08:50:45+09:00",
   "status": "partial",
-  "notes": "카본밸류 납품, 핵사에너지 우수상, 퍼스트랩 35억원 투자, 땡스카본 녹색기술대상 추가. 기존 539건 보존 및 정렬 검증. 땡스카본 KOTRA 협약 발생일·기존 사업 관계 및 피엠아이바이오텍 인증일 미확정. 개별 전수 검증 미완료.",
+  "notes": "LUMOS-II 탑재 위성 발사 성과 1건 추가, 기존 543건 보존 및 정렬 검증. KOTRA 협약 발생일 및 기존 사업 관계 미확정. 개별 전수 검증 미완료.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
