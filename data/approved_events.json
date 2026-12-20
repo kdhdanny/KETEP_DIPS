@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T08:10:33.055+09:00",
+  "updated_at": "2026-12-21T08:50:45+09:00",
   "events": [
     {
       "company": "주식회사 이유씨엔씨",
@@ -419,6 +419,17 @@
       "url": "https://www.bcnhexa.com/About-Us",
       "evidence": true,
       "source_kind": "approved"
+    },
+    {
+      "company": "플렉셀스페이스 주식회사",
+      "date": "2026-10",
+      "year": "2026",
+      "text": "우주용 태양전지 LUMOS-II 탑재 위성 SLEDGE-1 누리호 5차 발사 성공(태양전지 실증 완료 아님)",
+      "display_text": "(’26.10월) 우주용 태양전지 LUMOS-II 탑재 위성 SLEDGE-1 누리호 5차 발사 성공(태양전지 실증 완료 아님)",
+      "tag": "기술개발",
+      "url": "https://flexellspace.com/company",
+      "evidence": true,
+      "source_kind": "auto_verified"
     },
     {
       "company": "주식회사 이유씨엔씨",
