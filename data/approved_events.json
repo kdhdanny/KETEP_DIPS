@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T08:46:56.855+09:00",
+  "updated_at": "2026-12-23T08:36:32+09:00",
   "events": [
     {
       "company": "주식회사 이유씨엔씨",
@@ -109,6 +109,17 @@
       "display_text": "(’26.12월) 포항산업과학연구원(RIST)에 RPB 기반 CO₂ 포집 연구용 장비 최종 납품(12월 16일 발표, 메탄올 생산 실증 완료 아님)",
       "tag": "판로개척",
       "url": "https://biz.heraldcorp.com/article/10971484",
+      "evidence": true,
+      "source_kind": "auto_verified"
+    },
+    {
+      "company": "주식회사 워터베이션",
+      "date": "2026-12",
+      "year": "2026",
+      "text": "KH벤처파트너스로부터 Pre-A 브릿지 후속 투자 유치(12월 22일 발표, 투자금액 및 정확한 납입일 비공개)",
+      "display_text": "(’26.12월) KH벤처파트너스로부터 Pre-A 브릿지 후속 투자 유치(12월 22일 발표, 투자금액 및 정확한 납입일 비공개)",
+      "tag": "투자",
+      "url": "https://www.mt.co.kr/future/2026/12/22/2026122209023817901",
       "evidence": true,
       "source_kind": "auto_verified"
     },
