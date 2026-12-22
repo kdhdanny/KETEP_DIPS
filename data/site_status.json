@@ -2,19 +2,19 @@
   "schema_version": 1,
   "automation_enabled": true,
   "schedule": "매일 오전 8시경 (Asia/Seoul, 유동 실행)",
-  "last_checked_at": "2026-12-22T08:46:56.855+09:00",
+  "last_checked_at": "2026-12-23T08:36:32+09:00",
   "companies_checked": 0,
   "coverage_complete": false,
   "checked_sources": [
     "GitHub 최신 파일 3개",
     "41개 기업명 8개 그룹 최근 14일 검색",
-    "더벨, 한국포장기술사회 수상작 자료, 써모랩코리아 공식 블로그, 카이트창업가재단, THE VC 3개사"
+    "머니투데이, 스타트업엔, 냉동공조저널, 동행일보, 기업 공식 홈페이지, 카이트창업가재단, 코네틱, The VC 대상 검색(유효 결과 미확보)"
   ],
   "added_event_count": 1,
-  "total_event_count": 545,
-  "last_update_at": "2026-12-22T08:46:56.855+09:00",
+  "total_event_count": 546,
+  "last_update_at": "2026-12-23T08:36:32+09:00",
   "status": "partial",
-  "notes": "써모랩코리아 2025 패키징 대전 수상 추가. 개별 전수 검증 미완료. 뉴라이즌 IPO 계획 제외, 기존 필터 공급 중복.",
+  "notes": "워터베이션 Pre-A 브릿지 후속 투자 추가. 개별 전수 검증 미완료. 정확한 납입일 및 금액 비공개. 워터트리네즈 기존 Seed 중복 가능성 보류.",
   "last_manual_update_at": "2026-12-03T14:31:00+09:00",
   "last_manual_added_event_count": 3,
   "pending_source_urls": [
